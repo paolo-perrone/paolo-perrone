@@ -29,10 +29,10 @@ I spent 8 years as an ML engineer, most of them building Prediktiva, the first d
 
 <!-- BLOG-POST-LIST:START -->
 - [What is Spec-Driven Development?](https://theaiengineer.substack.com/p/what-is-spec-driven-development)
-- [From Spec to Production](https://theaiengineer.substack.com/p/from-spec-to-production)
 - [How to Add Web Search to an AI Agent With Brave](https://theaiengineer.substack.com/p/how-to-add-web-search-to-an-ai-agent)
 - [How DeepSeek Distilled R1](https://theaiengineer.substack.com/p/how-deepseek-distilled-r1)
 - [What is a Voice Agent?](https://theaiengineer.substack.com/p/what-is-a-voice-agent)
+- [How a Forward Deployed Engineer Actually Works](https://theaiengineer.substack.com/p/how-a-forward-deployed-engineer-actually)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
