@@ -30,7 +30,7 @@ I spent 8 years as an ML engineer, most of them building Prediktiva, the first d
 <!-- BLOG-POST-LIST:START -->
 - [How to Test an AI Code Reviewer With Google Antigravity](https://theaiengineer.substack.com/p/how-to-test-an-ai-code-reviewer)
 - [How to Run a Coding Agent Overnight](https://theaiengineer.substack.com/p/how-to-run-a-coding-agent-overnight)
-- [Building an LLM Gateway With Google Antigravity](https://theaiengineer.substack.com/p/building-an-llm-gateway-with-google)
+- [How to Build an LLM Gateway With Google Antigravity](https://theaiengineer.substack.com/p/building-an-llm-gateway-with-google)
 - [What is a Search Index?](https://theaiengineer.substack.com/p/what-is-a-search-index)
 - [What is a Software Factory?](https://theaiengineer.substack.com/p/what-is-a-software-factory)
 <!-- BLOG-POST-LIST:END -->
