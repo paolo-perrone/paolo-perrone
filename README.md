@@ -28,11 +28,11 @@ I spent 8 years as an ML engineer, most of them building Prediktiva, the first d
 ## 📖 Latest From The AI Engineer
 
 <!-- BLOG-POST-LIST:START -->
+- [How to Debug From Logs With a Coding Agent](https://theaiengineer.substack.com/p/how-to-debug-from-logs-with-a-coding)
 - [How to Test an AI Code Reviewer With Google Antigravity](https://theaiengineer.substack.com/p/how-to-test-an-ai-code-reviewer)
 - [How to Run a Coding Agent Overnight](https://theaiengineer.substack.com/p/how-to-run-a-coding-agent-overnight)
 - [How to Build an LLM Gateway With Google Antigravity](https://theaiengineer.substack.com/p/building-an-llm-gateway-with-google)
 - [What is a Search Index?](https://theaiengineer.substack.com/p/what-is-a-search-index)
-- [What is a Software Factory?](https://theaiengineer.substack.com/p/what-is-a-software-factory)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
